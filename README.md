@@ -1,25 +1,16 @@
-# Advanced SQL Learning 🚀
+# 🗄️ Advanced SQL Learning
 
-A practical SQL learning repository covering beginner to advanced database concepts.
+Master SQL through practical examples and real-world database projects.
 
-## Topics
-- SQL Fundamentals
-- Database Design
-- Primary & Foreign Keys
-- Joins and Subqueries
-- Aggregate Functions
-- CTEs and Window Functions
+### Topics
+- SQL Queries & Joins
+- Subqueries & CTEs
+- Window Functions
 - Stored Procedures
-- Views and Triggers
-- Indexing and Query Optimization
-- Transactions and ACID Properties
-- Database Security
+- Indexing & Optimization
+- Transactions
 
-## Practice Projects
-- Student Management Database
-- E-Commerce Database
-- Banking Management Database
-- Employee Management System
+### Database
+PostgreSQL
 
-**Language:** SQL  
-**Goal:** Become an advanced SQL developer.
+**Goal:** Become an advanced SQL developer. 🚀
